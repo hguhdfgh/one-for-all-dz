@@ -3,7 +3,7 @@
 (() => {
   const CDN = 'https://cdn.jsdelivr.net/gh/hguhdfgh/media@9ca1c13/one-for-all/';
   window.OFA_CDN = CDN;
-  const LOGO = 'https://cdn.jsdelivr.net/gh/hguhdfgh/media@978f3ae/one-for-all/v4/logo-mark.svg';
+  const LOGO = document.currentScript.src.replace(/brand\.js.*$/, 'brand/symbol_blue.svg'); // Ishak AI symbol
   const st = document.createElement('style');
   st.textContent = '.logo.img{background:none;padding:0;overflow:hidden;box-shadow:none}.logo.img img{width:100%;height:100%;object-fit:contain}'
     + '.card.empty .eimg{width:128px;height:128px;margin:0 auto 6px;object-fit:contain;filter:drop-shadow(0 12px 16px rgba(21,132,58,.22))}'
